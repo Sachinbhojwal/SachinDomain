@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background: #333;
+    padding: 20px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    list-style: none;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #f4a261;
+}
+
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+#home {
+    background: #2d6a4f;
+    color: white;
+}
+
+#home h1 {
+    font-size: 3rem;
+}
+
+#projects .project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background: #f4f4f4;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+#skills .progress-bar {
+    height: 10px;
+    background: #ddd;
+    border-radius: 5px;
+}
+
+#skills .progress-bar.html {
+    width: 90%;
+    background: #e76f51;
+}
+
+#skills .progress-bar.css {
+    width: 80%;
+    background: #2a9d8f;
+}
+
+@media screen and (max-width: 768px) {
+    header {
+        padding: 10px;
+    }
+    
+    nav ul {
+        flex-direction: column;
+    }
+    
+    section {
+        padding: 30px 10px;
+    }
+}
+
+.parallax {
+    background-image: url('your-image.jpg');
+    height: 40vh;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+}
+.project-card {
+    transition: transform 0.3s ease-in-out;
+}
+
+.project-card:hover {
+    transform: scale(1.1); /* Enlarge the card on hover */
+}
+
